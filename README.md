@@ -98,4 +98,4 @@ flowchart LR
 
 ## 作者
 
-黎健强 · AI 全栈开发工程师 · 451519474@qq.com · [CSDN 博客](https://blog.csdn.net/u012565111)
+黎健强 · AI 全栈开发工程师 · 451519474@qq.com 
